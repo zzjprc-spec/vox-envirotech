@@ -139,6 +139,14 @@
       }
     },
     {
+      k: ["one pager", "one-pager", "brochure", "datasheet", "data sheet", "product sheet", "pdf", "download", "一页资料", "产品资料", "宣传册", "下载", "ficha", "folleto", "catálogo", "descargar"],
+      a: {
+        en: "You can preview and download the VOx-XiX PM ASD technical one-pager at https://www.voxenviro.com/pm-asd-one-pager.html. It covers the mechanical structure, speed control, key benefits and comparisons with VFDs and throttling.",
+        zh: "您可以在 https://www.voxenviro.com/pm-asd-one-pager.html 预览并下载 VOx-XiX 永磁调速器产品一页资料，内容包括机械结构、调速原理、主要优势，以及与变频器和节流控制的比较。",
+        es: "Puede ver y descargar la ficha técnica del VOx-XiX PM ASD en https://www.voxenviro.com/pm-asd-one-pager.html. Incluye la estructura mecánica, el control de velocidad, las ventajas principales y la comparación con VFD y estrangulación."
+      }
+    },
+    {
       k: ["calculator", "estimate", "saving calculator", "payback", "energy calculator", "计算器", "估算", "回收期", "calculadora", "estimación", "ahorro"],
       a: {
         en: "Use our Energy Saving Calculator (linked in the Solutions → Energy Saving section) to estimate the energy, cost and CO2 savings from the VOx-XiX PM ASD.",
